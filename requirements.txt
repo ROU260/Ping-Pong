@@ -1,0 +1,25 @@
+# ==============================================
+# Ping Pong Game - Python Requirements
+# ==============================================
+# This file lists all Python dependencies required
+# to run the Ping Pong game project.
+#
+# How to install:
+# ---------------
+# Run the following command in your terminal:
+# 
+#     pip install -r requirements.txt
+#
+# ==============================================
+# NOTES:
+# - The turtle module comes pre-installed with Python.
+# - No additional libraries are required for the base game.
+# - If you add new libraries, list them below with their versions.
+# ==============================================
+
+# Example of adding libraries in the future:
+# pygame==2.6.0
+# numpy==1.26.4
+
+# Current dependencies:
+# (None required at the moment)
